@@ -1,0 +1,125 @@
+@reference "tailwindcss";
+
+.app-container {
+  @apply px-8 py-6 space-y-6;
+}
+
+.board-grid {
+  @apply grid grid-cols-4 gap-6;
+}
+.navbar {
+  @apply bg-white border-b border-[--color-border]
+         px-8 py-4 flex items-center justify-between;
+}
+
+.nav-title {
+  @apply text-xl font-semibold;
+}
+
+.nav-select {
+  @apply text-sm border border-[--color-border]
+         rounded-md px-3 py-1 bg-gray-50;
+}
+
+.nav-search {
+  @apply border border-[--color-border]
+         rounded-md px-3 py-1 text-sm w-64;
+}
+
+.nav-avatar {
+  @apply w-9 h-9 rounded-full bg-indigo-600
+         text-white flex items-center justify-center
+         text-sm font-medium;
+}
+.stats-grid {
+  @apply grid grid-cols-4 gap-6;
+}
+
+.stats-card {
+  @apply bg-white border border-[--color-border]
+         rounded-xl p-6 shadow-sm;
+}
+
+.stats-label {
+  @apply text-sm text-[--color-text-secondary];
+}
+
+.stats-value {
+  @apply text-2xl font-semibold mt-2;
+}
+.column {
+  @apply bg-gray-50 border border-[--color-border]
+         rounded-[--radius-column] p-4 flex flex-col;
+}
+
+.column-header {
+  @apply flex justify-between items-center mb-4;
+}
+
+.column-title {
+  @apply font-semibold text-gray-700;
+}
+
+.column-count {
+  @apply text-sm text-gray-400 ml-2;
+}
+
+.column-add-btn {
+  @apply text-gray-400 hover:text-gray-600 transition;
+}
+.task-card {
+  @apply bg-[--color-bg-card]
+         border border-[--color-border]
+         rounded-[--radius-card]
+         p-4 shadow-sm
+         transition duration-200
+         hover:shadow-md;
+}
+
+.task-title {
+  @apply font-medium text-gray-800;
+}
+
+.task-description {
+  @apply text-sm text-[--color-text-secondary] mt-1;
+}
+
+.task-tags {
+  @apply flex flex-wrap gap-2 mt-3;
+}
+
+.task-footer {
+  @apply flex justify-between items-center mt-4;
+}
+
+.task-due {
+  @apply text-xs text-gray-400;
+}
+.tag {
+  @apply text-xs bg-gray-100 text-gray-600
+         px-2 py-1 rounded-md;
+}
+.badge {
+  @apply text-xs px-2 py-1 rounded-full font-medium;
+}
+
+.badge-low {
+  @apply bg-[--color-priority-low-bg]
+         text-[--color-priority-low];
+}
+
+.badge-medium {
+  @apply bg-[--color-priority-medium-bg]
+         text-[--color-priority-medium];
+}
+
+.badge-high {
+  @apply bg-[--color-priority-high-bg]
+         text-[--color-priority-high];
+}
+.avatar {
+  @apply w-8 h-8 rounded-full
+         bg-indigo-100 text-indigo-600
+         flex items-center justify-center
+         text-xs font-semibold;
+}

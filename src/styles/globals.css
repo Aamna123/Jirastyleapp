@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* ===============================
+   Design Tokens (Tailwind v4 way)
+   =============================== */
+
+@theme {
+  --color-bg-page: #f3f4f6;
+  --color-bg-card: #ffffff;
+  --color-border: #e5e7eb;
+
+  --color-text-primary: #111827;
+  --color-text-secondary: #6b7280;
+
+  --color-priority-low: #16a34a;
+  --color-priority-medium: #f59e0b;
+  --color-priority-high: #dc2626;
+
+  --color-priority-low-bg: #dcfce7;
+  --color-priority-medium-bg: #fef3c7;
+  --color-priority-high-bg: #fee2e2;
+
+  --radius-card: 14px;
+  --radius-column: 16px;
+}
+
+/* ===============================
+   Base Layout
+   =============================== */
+
+body {
+  @apply bg-[--color-bg-page] text-[--color-text-primary] antialiased;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+input,
+select {
+  @apply outline-none;
+}
